@@ -32,7 +32,7 @@ I built a custom store for handcrafted wood products, including customer account
 [![Chehalem Green storefront scrolling from handcrafted cutting boards to the product catalog](https://raw.githubusercontent.com/JoeStebbins/JoeStebbins/main/chehalem-green.gif)](https://chehalemgreen.net/)
 
 **[The Cayman Club](https://joestebbins.dev/portfolio/cayman-club-web-development.php)**  
-I integrated WebRezPro for 10 beachfront condos and built a dashboard where owners manage content, rates, and maintenance.
+I built the entire Cayman Club website from scratch using custom PHP and MySQL. I created individual pages and photo and video galleries for each of the 10 beachfront condos, integrated WebRezPro for reservations, and built a dashboard where owners manage content, rates, and maintenance.
 
 [![The Cayman Club reservation search, beachfront views and condo details](https://raw.githubusercontent.com/JoeStebbins/JoeStebbins/main/cayman-club.gif)](https://thecaymanclub.com/)
 
