@@ -1,22 +1,38 @@
-# Joe Stebbins · Oregon web developer
+# Joe Stebbins · Senior full-stack web developer
 
-I build and repair websites for businesses that take bookings and sell online. In 20+ years of web development, I've worked on everything from a single broken checkout to a custom reservation system.
+I build websites, online stores, and software that automates business processes. I also take over existing sites when a checkout fails, a WordPress update breaks a page, or a business needs to move hosts.
+
+Based in Oregon, I've spent 20+ years working directly with clients from planning and design through deployment and ongoing support.
+
+[Discuss a project or repair](https://joestebbins.dev/?utm_source=github&utm_medium=referral&utm_campaign=profile#contact) · [View my portfolio](https://joestebbins.dev/)
+
+## What I do
+
+- **WordPress builds and repairs** — New sites, redesigns, custom themes and plugins, LMS integrations, malware cleanup, content recovery, and ongoing maintenance.
+- **WooCommerce and custom e-commerce** — Product catalogs, carts, checkout troubleshooting, payment gateways, inventory, order management, and Google and Pinterest product feeds.
+- **Hosting, DNS, and migrations** — Site and database transfers, domain and DNS changes, SSL certificates, email configuration, backups, staging, and production deployments.
+- **SaaS and automation** — Custom web applications, AI workers, REST API integrations, database design, admin dashboards, and content management tools.
+- **Booking and reservations** — Availability, rates, scheduling, intake forms, confirmation emails, and WebRezPro and Amelia integrations.
+- **Technical SEO and analytics** — Structured data, XML sitemaps, Core Web Vitals, media optimization, Google Analytics 4, and Google Tag Manager.
 
 ## Selected work
 
+**Document conversion SaaS**  
+I built a platform that uses AI workers to automate the entire document conversion process.
+
+**Chehalem Green**  
+I built a custom store for handcrafted wood products, including customer accounts, catalog management, order processing, and product feeds for Google and Pinterest.
+
 **[The Cayman Club](https://joestebbins.dev/portfolio/cayman-club-web-development.php)**  
-Guests can browse 10 beachfront condos and check availability in real time. I built the PHP site, integrated the reservation system, and created a dashboard where owners manage rates, content, and maintenance.
+I integrated WebRezPro for 10 beachfront condos and built a dashboard where owners manage content, rates, and maintenance.
 
 **[Pampered Ponies](https://joestebbins.dev/portfolio/pampered-ponies-web-development.php)**  
-Visitors can explore horseback tours in Grand Cayman and choose a ride. I built the interactive ride picker, video galleries, and scroll animations.
+I built an interactive ride picker and optimized video galleries so visitors can compare horseback tours on mobile.
 
-## Code sample
+## Development tools
 
-**[PHP and MySQL storefront](https://github.com/JoeStebbins/php-mysql-ecommerce)**  
-Explore how product management, a shopping cart, customer accounts, and orders fit together in a responsive e-commerce application.
+- **Front end** — JavaScript (ES6+), React, HTML5, CSS3, Tailwind CSS
+- **Back end and data** — PHP, Python, MySQL, SQL, AJAX, JSON
+- **Deployment and media** — Apache, cPanel, SFTP, FFmpeg, ImageMagick
 
-## Working together
-
-I can build a new site, take over an existing PHP or WordPress project, or troubleshoot a broken checkout, booking form, or conversion tracking setup.
-
-[Tell me about your project](https://joestebbins.dev/?utm_source=github&utm_medium=referral&utm_campaign=profile#contact). If you already have a site, include the URL and what you'd like customers to be able to do there.
+[Explore my PHP and MySQL storefront demo](https://github.com/JoeStebbins/php-mysql-ecommerce) to see how customer accounts, carts, and orders work together.
