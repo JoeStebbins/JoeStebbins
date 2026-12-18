@@ -6,6 +6,12 @@ Based in Oregon, I've spent 20+ years working directly with clients from plannin
 
 [Discuss a project or repair](https://joestebbins.dev/?utm_source=github&utm_medium=referral&utm_campaign=profile#contact) · [View my portfolio](https://joestebbins.dev/)
 
+## Free website tools
+
+[Plan WordPress redirects](https://joestebbins.github.io/site-tools/#redirects) · [Compare DNS records](https://joestebbins.github.io/site-tools/#dns) · [Check a WooCommerce CSV](https://joestebbins.github.io/site-tools/#products)
+
+Try an example or paste your own data. All three tools run in your browser. [View the source and tests](https://github.com/JoeStebbins/site-tools).
+
 ## What I do
 
 - **WordPress builds and repairs** — New sites, redesigns, custom themes and plugins, LMS integrations, malware cleanup, content recovery, and ongoing maintenance.
@@ -35,4 +41,4 @@ I built an interactive ride picker and optimized video galleries so visitors can
 - **Back end and data** — PHP, Python, MySQL, SQL, AJAX, JSON
 - **Deployment and media** — Apache, cPanel, SFTP, FFmpeg, ImageMagick
 
-[Explore my PHP and MySQL storefront demo](https://github.com/JoeStebbins/php-mysql-ecommerce) to see how customer accounts, carts, and orders work together.
+> [Explore my PHP and MySQL storefront demo](https://github.com/JoeStebbins/php-mysql-ecommerce) to see how customer accounts, carts, and orders work together.
