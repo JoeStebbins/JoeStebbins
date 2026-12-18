@@ -26,7 +26,7 @@ Try an example or paste your own data. All three tools run in your browser. [Vie
 **Document conversion SaaS**  
 I built a platform that uses AI workers to automate the entire document conversion process.
 
-**Chehalem Green**  
+**[Chehalem Green](https://chehalemgreen.net)**  
 I built a custom store for handcrafted wood products, including customer accounts, catalog management, order processing, and product feeds for Google and Pinterest.
 
 **[The Cayman Club](https://joestebbins.dev/portfolio/cayman-club-web-development.php)**  
