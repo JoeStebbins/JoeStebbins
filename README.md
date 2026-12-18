@@ -29,11 +29,17 @@ I built a platform that uses AI workers to automate the entire document conversi
 **[Chehalem Green](https://chehalemgreen.net)**  
 I built a custom store for handcrafted wood products, including customer accounts, catalog management, order processing, and product feeds for Google and Pinterest.
 
+[![Chehalem Green storefront featuring handcrafted Oregon cutting boards](https://raw.githubusercontent.com/JoeStebbins/JoeStebbins/main/chehalem-green.jpg)](https://chehalemgreen.net/)
+
 **[The Cayman Club](https://joestebbins.dev/portfolio/cayman-club-web-development.php)**  
 I integrated WebRezPro for 10 beachfront condos and built a dashboard where owners manage content, rates, and maintenance.
 
+[![The Cayman Club beachfront condos and reservation search](https://raw.githubusercontent.com/JoeStebbins/JoeStebbins/main/cayman-club.jpg)](https://thecaymanclub.com/)
+
 **[Pampered Ponies](https://joestebbins.dev/portfolio/pampered-ponies-web-development.php)**  
 I built an interactive ride picker and optimized video galleries so visitors can compare horseback tours on mobile.
+
+[![Pampered Ponies beach riding homepage with tour and booking options](https://raw.githubusercontent.com/JoeStebbins/JoeStebbins/main/pampered-ponies.jpg)](https://ponies.ky/)
 
 ## Development tools
 
